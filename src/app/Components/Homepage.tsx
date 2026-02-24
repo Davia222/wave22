@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from 'motion/react'
 import React, { useRef, useState } from 'react'
 import Header from './Header'
 import Marquee from "react-fast-marquee";
-import WhiteSec from './WhiteSec';
+
 import ThirdSec from './ThirdSec';
 import FourthSec from './FourthSec';
 import Footer from './Footer';

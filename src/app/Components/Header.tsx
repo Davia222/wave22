@@ -1,11 +1,11 @@
 "use client"
-import React, { useEffect, useRef, useState } from 'react'
+import React, {  useState } from 'react'
 import Image from 'next/image'
-import {Squash as Hamburger } from 'hamburger-react'
-import { easeInOut, motion, useAnimate, animate, useScroll, useMotionValueEvent } from 'motion/react'
-import Lottie from 'lottie-react'
+
+import { motion, useScroll, useMotionValueEvent } from 'motion/react'
+
 import LottieMusic from './LottieMusic'
-import { div } from 'motion/react-client'
+
 
 
 
@@ -15,10 +15,6 @@ const Header:React.FC<any> = ({triggerHeader})=> {
 
   ///////////////////////////////////// Up and down header effect onScroll ///////////////////////
 
-const [hamburg, setHamburg] = useState(100)
-
-
- const [scope, animate] = useAnimate()
 
  const [goingUp, setGoingUp] = useState(0)
 
@@ -98,7 +94,7 @@ const [headerColor,setHeaderColor] = useState("")
     
     }}
 
-    ref={scope}
+    
 
     initial={{y:0}}
     animate={{y:goingUp, transition:{duration:0.3, ease:"easeInOut"}}}

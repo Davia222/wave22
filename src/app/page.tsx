@@ -34,7 +34,6 @@ export default function Home() {
 
   const [loading,setLoading] = useState(false)
 
-  const [homePage, sethomePage] = useState(false)
 
 
   useEffect(()=>{

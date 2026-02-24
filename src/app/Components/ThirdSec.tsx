@@ -1,5 +1,6 @@
-import { motion, scale } from 'motion/react'
-import { html } from 'motion/react-client'
+"use client"
+
+import { motion } from 'motion/react'
 import React, { useState } from 'react'
 import WhiteSec from './WhiteSec'
 import Image from 'next/image'

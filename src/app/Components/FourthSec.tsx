@@ -1,7 +1,7 @@
 "use client"
 import React, { useRef, useState } from 'react'
 import {motion, useMotionValueEvent, useScroll } from 'motion/react'
-import Image from 'next/image'
+
 
 function FourthSec() {
 

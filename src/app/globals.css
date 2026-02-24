@@ -1,0 +1,944 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import "tailwindcss";
+
+
+
+
+/* ///////////////////////////// Loading CSS ///////////////////////////////////////////// */
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html::-webkit-scrollbar{
+    width: 0;
+}
+
+
+
+
+.loadingAlpha{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+}
+
+.loading{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1759578282/Wave%2022/WhatsApp_Image_2025-10-04_at_12.44.15_gnejcx.jpg);
+
+    background-repeat: no-repeat;
+    background-size:50%;
+    background-position: center;
+    position: absolute;
+    /* opacity: 0.7; */
+    mask-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1759576974/Wave%2022/22_caifaf.svg);
+    mask-repeat: no-repeat;
+
+    mask-position: center;
+    mask-size: 50%;
+    animation: changeImage 3.5s infinite ;
+   
+}
+
+@media (max-width:900px) {
+  .loading{
+   background-size: 80%;
+   mask-size: 80%;
+
+  }
+}
+
+
+
+@keyframes changeImage {
+
+
+    0%{
+        background-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1759578282/Wave%2022/WhatsApp_Image_2025-10-04_at_12.44.15_gnejcx.jpg);
+    }
+
+   
+
+    20%{
+        background-image: url(https://images.unsplash.com/photo-1672454158574-5f978761d872?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    }
+
+    40%{
+        background-image: url(https://images.unsplash.com/photo-1587412740702-421cb18d4541?q=80&w=682&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    }
+
+    60%{
+        background-image: url(https://images.unsplash.com/photo-1656107757623-90be1e38db91?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEwfHx8ZW58MHx8fHx8);
+    }
+
+    80%{
+        background-image: url(https://images.unsplash.com/photo-1537784755374-7bf81d02f58a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    }
+
+}
+
+.loadingTxt{
+    font-size: 20vh;
+    width: 100%;
+    font-family: "Orbitron", sans-serif;
+    color: white;
+    text-align: center;
+}
+
+
+.backgroundFadeOut{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    z-index: 5;
+    top: 0;
+}
+
+.backgroundFadeOut div{
+    width:  20%;
+    height: 100%;
+    background-color: white;
+    border: 1px solid #aaaaaa;
+}
+
+.loadingWel{
+    font-size: 10vw;
+    color: white;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width:720px) {
+    .loadingTxt{
+        font-size: 20vw;
+              
+    }
+}
+
+.cover{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.cover div{
+    background-color: white;
+    height: 5vw;
+    width: 5vw;
+    border-radius: 50%;
+}
+
+.cover p{
+    font-size: 10vw;
+    color:white;
+    font-family: "Orbitron", sans-serif;
+}
+
+
+/* /////////////////////////////// Loading CSS Ends //////////////////////////////////// */
+
+
+
+/* //////////////////////////////// Homepage Hero Section ///////////////////////////// */
+
+
+html{
+    background-color: black;
+}
+
+
+
+.homePageHero{
+    background-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1760355465/Wave%2022/369030ee-7406-4522-907e-62009156e013.png);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+
+    width: 100%;
+    background-color: black;
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    mask-image: linear-gradient(to top, transparent , black );
+    transition: 1s ease-in-out;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 5px solid  blue; */
+  
+    
+}
+
+
+
+/* //////////////////////// Header Styles ////////////////////////////////////// */
+
+
+header{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: absolute;
+    /* border: 2px solid blue; */
+    z-index: 10;
+    transition: 0.5s ease-in-out;
+  }
+  
+  .logo{
+    /* border: 1px solid black; */
+    flex-shrink: 0;
+  
+  }
+  
+  .headerStrecher{
+    height: 80%;
+    width: 75%;
+    
+  
+  }
+  
+  
+  .contactAndHamburger{
+    height: 80%;
+    width: 200px;
+    /* border: 1px solid white; */
+    flex-shrink: 0;
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+  }
+
+  .contactAndHamburger2{
+    height: 80%;
+    width: 200px;
+    /* border: 1px solid white; */
+    flex-shrink: 0;
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+  }
+
+  .contactAndHamburger2 nav{
+    height: 100%;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 12px;
+    mask-image: linear-gradient(to left, transparent , black , black 90% );
+    cursor: pointer;
+    font-family: "Orbitron", sans-serif;
+
+
+  }
+  
+  .contactHeader{
+    position: relative;
+    height: 50px;
+    width: 170px;
+    border-radius: 50px;
+    background-color: #FF5C00;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  
+  .contactHeader div{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 300%;
+    width: 100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    color:  black;
+  }
+  
+  .contactHeaderP{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff24;
+  
+    color: black;
+    border-radius: 50px;
+  }
+  
+  
+  .hamburger{
+    background-color: white;
+    border-radius: 50%;
+    height: 48px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .menuButton{
+    color: white;
+    font-family: "Orbitron", sans-serif;
+    cursor: pointer;
+
+  }
+  
+  @media (max-width:480px) {
+  
+    .contactAndHamburger{
+      justify-content: flex-end;
+      display: none;
+
+    }
+  
+    .contactHeader{
+      display: none;
+    }
+  }
+
+  /* /////////////////////// Header style Ends //////////////////////// */
+
+
+
+
+  /* ////////////////////// Hero Section Details /////////////////////// */
+
+
+  .heroSecDetailsSec{
+    height: 25vw;
+    width: 100%;
+    /* border: 2px solid white; */
+    padding-left: 10%;
+    padding-right: 5%;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .heroSecDetailsSec div{
+    /* border: 1px solid white; */
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }  
+
+  .detailsHeroLogo{
+    color: white;
+    font-family: "Orbitron", sans-serif;
+  }
+
+  .detailsHeroTxt{
+    color: white;
+    font-family: "Orbitron", sans-serif;
+    font-size: 10vw;
+  }
+
+  .heightSpacer{
+    height: 100vh;
+    /* border: 2px solid white; */
+  }
+
+
+   /* ////////////////////// Hero Section Details /////////////////////// */
+
+
+/* ///////////// */
+
+
+  /* ///////////////////////////// section two //////////////////////////// */
+
+  .homeSec2{
+   
+    width: 100%;
+
+    /* border: 5px solid orange; */
+    
+    mask-image: linear-gradient(to top, transparent , black 30% );
+    height: auto;
+
+
+
+  }
+
+  .marqueParentDiv{
+    /* border: 2px solid white; */
+
+    overflow: hidden;
+    height: 15vw;
+    width: 100%;
+  }
+
+
+  .sec2Marquee{
+    height: 15vw;
+    width: 100%;
+    color: #aaaaaa;
+    font-size: 10vw;
+    font-family: "Orbitron", sans-serif;
+    overflow: hidden;
+  }
+
+  #about{
+    /* height: 810px; */
+    width: 100%;
+    /* border: 5px solid white; */
+    padding-top: 20%;
+    padding-left: 3%;
+    padding-right: 3%;
+    padding-bottom: 10%;
+  }
+
+  @media (max-width:480px) {
+    #about{
+      padding-bottom: 20%;
+    }
+  }
+
+  .aboutHeader{
+    color: #aaaaaa;
+    font-size: 15px;
+    font-family: "Orbitron", sans-serif;
+    width: 100%;
+    padding-left: 15%;
+
+  }
+
+  .scrollTarget1{
+    color: #aaaaaa;
+    font-family: "Orbitron", sans-serif;
+    font-size: 4vw;
+    margin-top: 50px;
+    width: 100%;
+    overflow: hidden;
+    /* border: 2px solid white; */
+    white-space: nowrap;
+
+
+  }
+
+
+ /* /////////////////// end of second section /////////////////////// */
+
+
+  .thirdSec{
+    width: 100%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* mask-image: linear-gradient(to bottom, transparent ,white 50%); */
+    /* background-color: white; */
+    /* border: 2px solid #aaaa; */
+
+
+
+  }
+
+  .generalInfoParent{
+    padding-top: 3%;
+    padding-bottom: 3%;
+
+    width: 100%;
+    border: 1px solid #aaaaaa;
+    display: flex;
+    padding-left: 5%;
+    padding-right: 5%;
+    justify-content: space-between;
+
+    align-items: center;
+    cursor:none;
+  }
+
+
+
+  
+
+  .generalInfoParent p{
+    font-family: "Orbitron", sans-serif;
+    
+  }
+
+  .artist{
+    color:#aaaaaa;
+    font-size: 12px;
+
+  }
+
+
+
+
+  .artistName{
+    color: white;
+    font-size: 6vw;
+    height: 90%;
+    width: 70%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+   
+
+
+  }
+
+
+
+
+
+  .artistPlus{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    color: white;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  .artistPlus:hover{
+    transition: 0.5s ease-in-out;
+    background-color: black;
+    color: black;
+  }
+
+  .whiteSec{
+   
+    background-repeat: no-repeat;
+    height: 400px;
+    width: 200px;
+    background-position: center;
+    background-size: contain;
+  }
+
+  .daveInfo{
+    padding-top: 3%;
+    padding-bottom: 3%;
+
+    width: 100%;
+    border: 2px solid #aaaa;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+
+
+  /* ///////////////////////////// Dave Onclick /////////////////////// */
+
+
+
+  
+  .daveImageDiv{
+    height:90%;
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor:auto;
+    color: white;
+    font-size: 2.5vw;
+    /* border: 5px solid red; */
+
+  }
+
+  .daveImageDivHide{
+   
+
+    height:90%;
+    width: 30vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor:auto;
+    color: white;
+    font-size: 2.5vw;
+    /* border: 5px solid red; */
+    color: #aaaaaa;
+
+
+
+    display: none;
+    
+  }
+
+  @media (max-width:1024px) {
+
+    .daveImageDiv{
+      display: none;
+    }
+
+    .daveImageDivHide{
+      display: flex;
+    }
+
+  }
+
+  .daveInfoNameDiv{
+
+    height:90%;
+    width: 37vw;
+    display: flex;
+    flex-direction: column;
+   
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+
+
+    cursor:auto;
+   
+    font-size: 2.5vw;
+
+    /* border: 5px solid red; */
+
+    color: #aaaaaa;
+
+    font-family: "Orbitron", sans-serif;
+  }
+
+ 
+  
+
+
+
+  /* /////////////////////////////////// lydi onClick Starts /////////////////////////// */
+
+
+  .lydiInfo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .lydiInfo div{
+    height:90%;
+    width: 35vw;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+   
+    cursor:auto;
+    color: white;
+  }
+
+  .infoName{
+    color: white;
+    font-size: 5vw;
+  }
+
+
+ 
+  /* ///////////////////////////////// third sec Ends //////////////////////////////// */
+
+
+  /* /////////////////////////////////// Four Sec Starts ////////////////////////////// */
+
+
+  .fourthSec{
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid white; */
+    padding-top: 10%;
+    padding-bottom:10% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+  }
+
+  @media (max-width:700px) {
+    .fourthSec{
+      flex-direction: column;
+
+    }
+
+    .ourSounds{
+      width: 90vw;
+    }
+
+    .ourStory{
+      width: 90vw;
+
+    }
+
+  }
+
+  .ourSounds{
+    width: 50vw;
+    height: 500px;
+    /* border: 2px solid #aaaaaa; */
+    background-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1763154746/Wave%2022/ourSounds_xqw2v0.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 6vw;
+    position: relative;
+    border: 1px solid black;
+
+  }
+
+  .ourSounds:hover{
+    mask-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1759576974/Wave%2022/22_caifaf.svg);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: 80%;
+    transition: 0.1s;
+    font-size: 0;
+
+  }
+
+
+
+
+  
+
+
+
+  .ourStory{
+    width: 50vw;
+    height: 500px;
+    /* border: 2px solid #aaaaaa; */
+    background-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1763154746/Wave%2022/ourStory_cicwwv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 6vw;
+    border: 1px solid black;
+
+  }
+
+  .ourStory:hover{
+    mask-image: url(https://res.cloudinary.com/dyrzp2wi6/image/upload/v1759576974/Wave%2022/22_caifaf.svg);
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: 80%;
+    transition: 0.1s;
+    font-size: 0;
+
+  }
+
+
+
+  .fourthSec p{
+  
+    font-family: "Orbitron", sans-serif;
+    color: white;
+    font-weight: 500;
+    z-index: 1000;
+  }
+
+  @media (max-width:700px) {
+    .fourthSec{
+      flex-direction: column;
+
+    }
+
+    .ourSounds{
+      width: 100vw;
+    }
+
+    .ourStory{
+      width: 100vw;
+      
+    }
+
+  }
+
+  /* //////////////////////////////////// Fourth Sec Ends ///////////////////////////////////// */
+
+
+
+
+
+
+  /* ///////////////////////////////// Footer Starts ////////////////////////////////////////// */
+
+
+  footer{
+    /* border: 2px solid black; */
+
+    padding-top:20px ;
+    background-color: white;
+   
+    width: 100%;
+  }
+
+  .footerNav{
+  
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5%;
+    padding-right: 5%;
+   
+
+
+  }
+
+  .footerNavItem{
+     /* border: 1px solid black; */
+     padding-left:10px ;
+     padding-right: 10px;
+     font-family: "Orbitron", sans-serif;
+     font-size: 12px;
+     white-space: nowrap;
+
+  }
+
+  .footerNavSpacer{
+    width: 40%;
+  }
+
+  @media (max-width:800px) {
+
+    .footerNav{
+      flex-direction: column;
+      height: auto;
+      gap: 20px;
+
+    }
+
+    .footerNavSpacer{
+      display: none;
+    }
+  }
+
+  .footerMarquee{
+    height: 8vw;
+    width: 100%;
+    color: black;
+    font-size: 5vw;
+    font-family: "Orbitron", sans-serif;
+    overflow: hidden;
+
+    padding-top: 2%;
+    padding-bottom: 2%;
+  }
+
+  .footerLogo{
+    font-family: "Orbitron", sans-serif;
+    font-size: 15vw;
+    white-space: nowrap;
+    font-weight: 900;
+    color: #aaaa;
+    /* border-top:2px solid black ; */
+    border-bottom:2px solid black ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 2%;
+    padding-bottom: 2%;
+
+  }
+
+  .footerCopyRight{
+    font-family: "Orbitron", sans-serif;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: 14px;
+
+    padding-top: 2%;
+    padding-bottom: 2%;
+  }
+
+
+  /* ///////////////////// Music Background /////////////////////// */
+
+
+  .bgMusicScreen{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    background-color: black;
+    z-index: 9999;
+  }
+
+  .startButton{
+    color: white;
+    padding: 1%;
+    font-family: "Orbitron", sans-serif;
+    font-size: 4vw;
+    border: 2px solid white;
+    border-radius: 30px;
+    cursor: pointer;
+    
+  }
+  
+
+
+
+
+
+
+
+
